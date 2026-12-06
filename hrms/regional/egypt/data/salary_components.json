@@ -1,0 +1,37 @@
+[
+    {
+        "doctype": "Salary Component",
+        "salary_component": "Housing Allowance",
+        "description": "Housing allowance (بدل سكن)",
+        "type": "Earning",
+        "is_tax_applicable": 1
+    },
+    {
+        "doctype": "Salary Component",
+        "salary_component": "Transport Allowance",
+        "description": "Transport allowance (بدل انتقال)",
+        "type": "Earning",
+        "is_tax_applicable": 1
+    },
+    {
+        "doctype": "Salary Component",
+        "salary_component": "Overtime",
+        "description": "Overtime pay (أجر العمل الإضافي)",
+        "type": "Earning",
+        "is_tax_applicable": 1
+    },
+    {
+        "doctype": "Salary Component",
+        "salary_component": "Social Insurance",
+        "description": "Employee share of social insurance (حصة العامل في التأمينات)",
+        "type": "Deduction",
+        "exempted_from_income_tax": 1
+    },
+    {
+        "doctype": "Salary Component",
+        "salary_component": "Salary Tax",
+        "description": "Salary income tax (ضريبة كسب العمل)",
+        "type": "Deduction",
+        "exempted_from_income_tax": 1
+    }
+]
